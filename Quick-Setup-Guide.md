@@ -1,0 +1,1 @@
+O pacote Phylodeep necessita de versões específicas (e geralmente obsoletas) de Python e diversas bibliotecas. O objetivo deste guia é ajudar novos colaboradores a reproduzirem uma configuração mínima para o uso do código (enquanto não pensamos em solução mais eficiente).
