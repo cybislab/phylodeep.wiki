@@ -1,4 +1,4 @@
-# Instalação
+## Instalação
 A documentação do Anaconda tem instruções específicas para a [instalação](https://docs.anaconda.com/miniconda/miniconda-install/) em Linux, macOS e Windows. Siga-as!
 
 ## Inicialização
